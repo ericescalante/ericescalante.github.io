@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title: Isomorphic React apps in PHP via dnode - 2
 comments: true
 ---
@@ -10,7 +10,7 @@ Now that we have coded our components, we need to link them up to a route handle
 
 ### Route configuration 
 
-{% highlight html linenos %}
+```html
 var React = require('react');
 var Route = require('react-router').Route;
 
@@ -19,7 +19,7 @@ module.exports = [
     <Route name='index' path="/developers/page/:page" handler={require('./developer_list.js')} ignoreScrollBehavior/>
   </Route>
 ];
-{% endhighlight %}
+```
 
 *Explanation*: At the top we declare our React dependency and then go ahead and create an instance of react-router. The next step is to export a route declaration, in which we declare that the path `/developers/page/:page` will be handled by the `developers_list.js` component.
 

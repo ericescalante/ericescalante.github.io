@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title: Parsing ginormous JSON files via jq streaming 
 tags: [jq, ruby, JSON]
 comments: true
