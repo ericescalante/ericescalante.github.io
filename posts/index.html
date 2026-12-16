@@ -1,8 +1,7 @@
 ---
-layout: post-index
+layout: default
 title: All Posts
 description: "An archive of posts."
-comments: false
 ---
 
 {% for post in site.posts %}
@@ -15,7 +14,7 @@ comments: false
       <ul>
     {% endif %}
 
-        <li class="entry-title"><a href="{{ site.url }}{{ post.url }}" title="{{ post.title }}">{{ post.title }}</a></li>
+        <li><a href="{{ post.url | relative_url }}" title="{{ post.title }}">{{ post.title }}</a></li>
 
     {% if forloop.last %}
       </ul>
@@ -25,7 +24,7 @@ comments: false
           </ul>
         </article>
         <article>
-          <h2 id="{{ next_year }}-ref" class="year-heading">{{next_year}}</h2>
+          <h2 id="{{ next_year }}-ref">{{next_year}}</h2>
           <ul>
         {% endif %}
     {% endif %}

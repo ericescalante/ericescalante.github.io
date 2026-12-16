@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title: Isomorphic React apps in PHP via dnode - 1
 tags: [react, node, php]
 comments: true
@@ -16,7 +16,7 @@ The application will implement three react components: a developer list, a mini 
   <image src="/images/miniprofile.png" style="width:100px;"/>
 </div> 
 
-{% highlight html linenos %}
+```html
 var React = require('react');
 
 var MiniProfile = React.createClass({
@@ -38,7 +38,7 @@ var MiniProfile = React.createClass({
 });
 
 module.exports = MiniProfile;
-{% endhighlight %}
+```
 
 *Explanation*: This component has only one dependency, so we declare a React instance on line 1. Using the react instance we proceed to create our component with `React.createClass` and give it the name MiniProfile. The `displayName` property allows the name of our component to be shown on the React plugin for chrome :)
 Next, our component implements the `render` method, with the user received as a property via `this.props.user` and lovely JSX. 
@@ -49,7 +49,7 @@ Finally, we export our MiniProfile so it's available for inclusion on other scri
   <image src="/images/pagination.png" style="width:100px;"/>
 </div> 
 
-{% highlight html linenos %}
+```html
 var React = require('react');
 var cx = require('classnames');
 var Link = require('react-router').Link;
@@ -81,15 +81,14 @@ var Pagination = React.createClass({
     );
   }
 });
- 
-{% endhighlight %}
+```
 
 *Explanation* This component has two additional dependencies beside just React. On line 2 we create an instance of [classnames](https://www.npmjs.com/package/classnames){:target="_blank"} used to add css classnames based on a condition (not showing the left chevron on the first page in this case). The second dependency is for [Link](http://rackt.github.io/react-router/#Link){:target="_blank"} a component that comes with [react-router](https://github.com/rackt/react-router){:target="_blank"}. Link will help us creating links that allow updating the browser's url while navigating through our developer list via ajax and also work as traditional anchor tags when javascript is not available, as in the case of a search robot or a clunky browser. The JSX bit just adds a 'previous' and 'next' chevrons so we can move back and forth in the list.
 
 ### Developer list
 <image src="/images/developerlist.png" style="width:600px;"/>
 
-{% highlight html linenos %}
+```html
 var React = require('react');
 var request = require('request');
 var MiniProfile = require('./miniprofile');
@@ -117,7 +116,7 @@ var DeveloperList = React.createClass({
     this.props.data.forEach(function(user, index) {
       profiles.push(<MiniProfile key={index} user={user}/>);
     });
-      
+
     return (
       <div>
         <div className="row">
@@ -130,7 +129,7 @@ var DeveloperList = React.createClass({
 });
 
 module.exports = DeveloperList;
-{% endhighlight %}
+```
 
 *Explanation*: It all comes together on our developer list component. Lines 1 - 4 define the dependencies for this component, starting with React. Then we create a [request](https://www.npmjs.com/package/request){:target="_blank"} instance, which we'll use later on to make our call to Github's API. The last to lines create instances of our previously defined MiniProfile and Pagination components.
 Of note here, is that we have created our data fetching function as a `static`, in order to be able to call it later on from React Router. The data resulting from this function will be passed by the router as a property of our developer list, so we can make use of it in line 26 in a `forEach` as a source to build individual MiniProfiles for each developer in our `render` function. To finish things off, we include our Pagination component and pass the current page as a property.

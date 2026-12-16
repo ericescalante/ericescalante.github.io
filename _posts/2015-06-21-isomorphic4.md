@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title: Isomorphic React apps in PHP via dnode - 4
 tags: [react, node, php]
 comments: true 
@@ -14,7 +14,7 @@ When installing the php dnode package with composer, I was surprised to find ins
 Also, when I first attempted this experiment, I tried using [Facebook's php library based on v8](https://github.com/reactjs/react-php-v8js){:target="_blank"} or straight [php v8](http://php.net/manual/en/book.v8js.php){:target="_blank"} but it soon became obvious that another solution was needed.
 
 ### In our node server
-{% highlight javascript linenos %}
+```javascript
 dserver = dnode({
   renderIndex: function(remoteParams, remoteCallback) {
     var router = Router.create({
@@ -38,7 +38,7 @@ dserver = dnode({
 dserver.listen(dnodePort);
 
 gutil.log("dnode: Listening on port " + dnodePort);
-{% endhighlight %}
+```
 
 *Explanation*: These lines come after the declaration of our `getHtml` function in our `server` script (around line 48 over there). To begin things, we declare the name of the function we want to expose via dnode, in this case `renderIndex`. When the php side of dnode calls, it will provide the parameters and a remote function to be invoked as a callback once  we're done. 
 
@@ -50,7 +50,7 @@ Inside our `renderIndex` function, on line 2, we'll perform the now familiar tas
   <image src="https://raw.githubusercontent.com/ericescalante/isomorphic-post-code/master/screenshots/screenshot2.png" style="width:600px;"/>
 </div> 
 
-{% highlight html linenos %}
+```html
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -89,8 +89,7 @@ Inside our `renderIndex` function, on line 2, we'll perform the now familiar tas
     </div>
   </body>
 </html>
-
-{% endhighlight %}
+```
 
 *Explanation*: The markup is just a simple html page, but close your eyes for a second and picture this implemented properly on a large, living app. 
 

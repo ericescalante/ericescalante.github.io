@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title: Isomorphic React apps in PHP via dnode
 tags: [react, node, php]
 comments: true

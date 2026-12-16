@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title: Creating a musical (data) pipeline
 tags: [go,python,bigquery,dataflow]
 comments: true

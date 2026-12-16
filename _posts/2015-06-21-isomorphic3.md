@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: default
 title: Isomorphic React apps in PHP via dnode - 3
 tags: [react, node, php]
 comments: true
@@ -11,7 +11,7 @@ Now the plot begins to thicken. It's time to work a little bit on the backend, b
 
 ### Node.js server
 
-{% highlight javascript linenos %}
+```javascript
 var React = require('react');
 var Router = require('react-router');
 var routes = require('./routes');
@@ -57,8 +57,7 @@ getHtml = function(reactOutput, data, state) {
   response += '</div>';
   return response += "<script src='http://localhost:" + regularPort + "/js/bundle.js'></script>";
 };
-
-{% endhighlight %}
+```
 
 *Feeble attempt at an explanation*: Ok, let's take this one step at a time. We start first by including our routes definition and setting  up a simple Express app. Finally we declare two variables that will tell node and dnode on which ports they should listen for connections.
 
@@ -75,7 +74,7 @@ We wrap things up on line 28 by sending the output of our `getHtml` function as 
 We  now have a working server and router to handle the initial request of a user. But we also need to configure our router to handle requests done once the page has been served, and do this without bothering the `server` script. We need now a `browser` script!
 
 
-{% highlight javascript linenos %}
+```javascript
 var React = require('react');
 var Router = require('react-router');
 var routes = require('./routes');
@@ -94,8 +93,7 @@ Router.run(routes, Router.HistoryLocation, function(Handler, state) {
     });
   }
 });
-
-{% endhighlight %}
+```
 
 *Explanation*: Thanks Cthulhu and all the Great Old Ones, things get more simple from now on. Ish. The first three lines should look familiar by now, so we can move along. On line 5 we create once again a router instance but this time we pass the browser url provided by `Router.HistoryLocation` together with our routes definition.
 
