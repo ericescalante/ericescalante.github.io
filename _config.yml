@@ -1,11 +1,14 @@
 title:            Eric Escalante
-description:      P
-disqus_shortname: ericescalante
+description:      Sriracha driven development — full-stack and platform engineering notes.
+# Comments. The old "ericescalante" Disqus forum is no longer active, so
+# comments are disabled. To re-enable, set the shortname of a live forum.
+disqus_shortname:
 reading_time:     true
 words_per_minute: 200
 # Your site's domain goes here (eg: https://mmistakes.github.io, http://yourdomain.com, etc)
 # When testing locally leave blank or use http://localhost:4000
-url: 
+url:              https://ericescalante.com
+baseurl:          ""
 
 # Owner/author information
 owner:
@@ -28,8 +31,11 @@ owner:
 # Background image to be tiled on all pages
 background: light_toast.png
 
-# Analytics and webmaster tools stuff goes here
-google_analytics:   UA-64338398-1
+# Analytics and webmaster tools stuff goes here.
+# Universal Analytics (UA-*) was retired in July 2023, so the old property
+# collected nothing. Replace with a GA4 "G-" measurement ID to re-enable,
+# or leave blank to disable analytics entirely.
+google_analytics:
 google_verify:      
 # https://ssl.bing.com/webmaster/configure/verify/ownership Option 2 content= goes here
 bing_verify:         

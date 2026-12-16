@@ -1,7 +1,7 @@
 ---
 layout: post-index
 title: Sriracha driven development
-description: ""
+description: Full-stack and platform engineering notes — Ruby, Go, Python, BigQuery.
 tags: [ruby, golang, python, bigquery, google-cloud]
 comments: false
 image:
