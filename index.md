@@ -4,6 +4,18 @@ title: Sriracha driven development
 description: Full-stack and platform engineering notes — Ruby, Go, Python, BigQuery.
 ---
 
+<section class="about-me">
+  <div class="about-me-photo" style="float:left; margin:0 20px 10px 0;">
+    <img src="{{ '/images/profile.jpeg' | relative_url }}" alt="Eric Escalante" width="160" />
+  </div>
+  <h2>About me</h2>
+  <p>Full-stack and platform engineer. I'm a <strong>Certified Professional Google Cloud Architect</strong>, currently building data and platform infrastructure at Songkick, with previous stints at busuu, Factory Media and PRISA. When I'm not wrangling Go, Ruby, Python and BigQuery, you'll usually find me hunting down the spiciest thing on the menu — I genuinely enjoy spicy food (the sriracha in the tagline is no joke).</p>
+  <p><a href="{{ '/about/' | relative_url }}">More about me →</a></p>
+  <div style="clear:both;"></div>
+</section>
+
+<hr />
+
 {% for post in paginator.posts %}
 <article class="post">
   <header class="post-header">
