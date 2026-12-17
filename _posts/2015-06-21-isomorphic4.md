@@ -14,7 +14,7 @@ When installing the php dnode package with composer, I was surprised to find ins
 Also, when I first attempted this experiment, I tried using [Facebook's php library based on v8](https://github.com/reactjs/react-php-v8js){:target="_blank"} or straight [php v8](http://php.net/manual/en/book.v8js.php){:target="_blank"} but it soon became obvious that another solution was needed.
 
 ### In our node server
-```javascript
+```js
 dserver = dnode({
   renderIndex: function(remoteParams, remoteCallback) {
     var router = Router.create({

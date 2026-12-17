@@ -16,7 +16,7 @@ The application will implement three react components: a developer list, a mini 
   <image src="/images/miniprofile.png" style="width:100px;"/>
 </div> 
 
-```html
+```js
 var React = require('react');
 
 var MiniProfile = React.createClass({
@@ -49,7 +49,7 @@ Finally, we export our MiniProfile so it's available for inclusion on other scri
   <image src="/images/pagination.png" style="width:100px;"/>
 </div> 
 
-```html
+```js
 var React = require('react');
 var cx = require('classnames');
 var Link = require('react-router').Link;
@@ -88,7 +88,7 @@ var Pagination = React.createClass({
 ### Developer list
 <image src="/images/developerlist.png" style="width:600px;"/>
 
-```html
+```js
 var React = require('react');
 var request = require('request');
 var MiniProfile = require('./miniprofile');

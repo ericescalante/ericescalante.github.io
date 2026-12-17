@@ -10,7 +10,7 @@ Now that we have coded our components, we need to link them up to a route handle
 
 ### Route configuration 
 
-```html
+```js
 var React = require('react');
 var Route = require('react-router').Route;
 
