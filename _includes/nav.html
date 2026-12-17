@@ -1,0 +1,7 @@
+<nav class="site-nav" role="navigation">
+  <a href="{{ '/' | relative_url }}">← Home</a>
+  {% unless page.url == '/about/' %}
+    <a href="{{ '/about/' | relative_url }}">About</a>
+  {% endunless %}
+  <a href="{{ '/posts/' | relative_url }}">All posts</a>
+</nav>
