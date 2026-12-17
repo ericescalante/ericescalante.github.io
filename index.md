@@ -29,6 +29,7 @@ description: Full-stack and platform engineering notes — Ruby, Go, Python, Big
 </article>
 {% endfor %}
 
+{% if paginator.total_pages > 1 %}
 <nav class="pagination">
   {% if paginator.previous_page %}
     <a href="{{ paginator.previous_page_path | relative_url }}" class="previous">Newer</a>
@@ -38,5 +39,6 @@ description: Full-stack and platform engineering notes — Ruby, Go, Python, Big
     <a href="{{ paginator.next_page_path | relative_url }}" class="next">Older</a>
   {% endif %}
 </nav>
+{% endif %}
 
 <p><a href="{{ '/posts/' | relative_url }}">Browse all posts →</a></p>
