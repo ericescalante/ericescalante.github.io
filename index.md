@@ -41,4 +41,3 @@ description: Full-stack and platform engineering notes — Ruby, Go, Python, Big
 </nav>
 {% endif %}
 
-<p><a href="{{ '/posts/' | relative_url }}">Browse all posts →</a></p>
