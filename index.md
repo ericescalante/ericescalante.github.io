@@ -10,7 +10,6 @@ description: Full-stack and platform engineering notes — Ruby, Go, Python, Big
   </div>
   <h2>About me</h2>
   <p>Full-stack and platform engineer. I'm a <strong>Certified Professional Google Cloud Architect</strong>, currently building data and platform infrastructure at Songkick, with previous stints at busuu, Factory Media and PRISA. When I'm not wrangling Go, Ruby, Python and BigQuery, you'll usually find me hunting down the spiciest thing on the menu.</p>
-  <p><a href="{{ '/about/' | relative_url }}">More about me →</a></p>
   <p><a href="{{ '/docs/Eric-Escalante-CV-2026.pdf' | relative_url }}">Download my CV →</a></p>
   <div style="clear:both;"></div>
 </section>
