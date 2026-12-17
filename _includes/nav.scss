@@ -1,0 +1,12 @@
+.site-nav {
+  margin: -1rem 0 2rem;
+
+  a {
+    display: inline-block;
+    margin-right: 1.5rem;
+
+    &:last-child {
+      margin-right: 0;
+    }
+  }
+}
