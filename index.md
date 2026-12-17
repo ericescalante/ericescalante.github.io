@@ -14,8 +14,6 @@ description: Full-stack and platform engineering notes — Ruby, Go, Python, Big
   <div style="clear:both;"></div>
 </section>
 
-<hr />
-
 {% for post in paginator.posts %}
 <article class="post">
   <header class="post-header">
