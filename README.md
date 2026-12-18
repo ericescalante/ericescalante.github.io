@@ -16,7 +16,6 @@ Personal tech blog for [Eric Escalante](https://ericescalante.com) — full-stac
 ├── _config.yml          # Site config, theme, plugins, author info
 ├── index.md             # Homepage (about-me + recent posts)
 ├── _posts/              # Blog posts (Markdown, YYYY-MM-DD-title.md)
-├── about/index.md       # About page
 ├── posts/index.html     # Archive of all posts
 ├── tags/                # Tag index pages
 ├── feed/                # Atom feed template
