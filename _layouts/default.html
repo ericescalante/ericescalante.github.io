@@ -26,13 +26,8 @@
     </button>
 
     <header class="page-header" role="banner">
-      {% assign title_text = page.title | default: site.title | default: site.github.repository_name %}
-      {% if title_text contains 'Sriracha' %}
-        <h1 class="project-name"><span style="color: #d72638; font-weight: 700;">Sriracha</span>{{ title_text | remove: 'Sriracha' }}</h1>
-      {% else %}
-        <h1 class="project-name">{{ title_text }}</h1>
-      {% endif %}
-      <h2 class="project-tagline">{{ page.description | default: site.description | default: site.github.project_tagline }}</h2>
+      <h1 class="project-name"><span style="color: #d72638;">Sriracha</span> driven development</h1>
+      <h2 class="project-tagline">Full-stack and platform engineering notes — Ruby, Go, Python, BigQuery.</h2>
       {% if site.github.is_project_page %}
         <a href="{{ site.github.repository_url }}" class="btn">View on GitHub</a>
       {% endif %}
