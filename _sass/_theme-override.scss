@@ -1,0 +1,147 @@
+/* ==========================================================================
+   Modern "Sriracha" Developer Theme Override
+   ========================================================================== */
+
+:root {
+  --bg-page: #fafaf9;          /* Warm off-white background */
+  --bg-surface: #ffffff;       /* Crisp card/content surface */
+  --text-main: #1c1917;        /* Deep charcoal for high readability */
+  --text-muted: #57534e;       /* Soft slate for subtitles & footer */
+  --accent: #dc2626;           /* Sriracha crimson */
+  --accent-hover: #b91c1c;     /* Darker chili red on hover */
+  --border-subtle: #e7e5e4;    /* Clean hairline borders */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --- Header Redesign (Ditching the heavy gradient) --- */
+.page-header {
+  background: var(--bg-surface);
+  background-image: none;
+  color: var(--text-main);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 3.5rem 1.5rem 2.5rem;
+  text-align: center;
+}
+
+.project-name {
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text-main);
+  margin-bottom: 0.5rem;
+}
+
+.project-tagline {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  font-weight: 400;
+  opacity: 1;
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+}
+
+/* --- Navigation Links --- */
+.page-header .btn {
+  display: inline-block;
+  color: var(--text-main);
+  background-color: transparent;
+  border: 1px solid var(--border-subtle);
+  border-radius: 9999px;
+  padding: 0.45rem 1.1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin: 0.25rem;
+  transition: all 0.2s ease;
+}
+
+.page-header .btn:hover {
+  background-color: var(--text-main);
+  color: var(--bg-surface);
+  border-color: var(--text-main);
+  transform: translateY(-1px);
+}
+
+/* --- Main Content Layout --- */
+.main-content {
+  max-width: 720px; /* Optimal reading width */
+  margin: 2.5rem auto;
+  padding: 2.5rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+.main-content h1,
+.main-content h2,
+.main-content h3 {
+  color: var(--text-main);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-top: 1.5rem;
+}
+
+/* --- Profile Image Polish --- */
+.main-content img[alt="Eric Escalante"] {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--bg-surface);
+  box-shadow: 0 0 0 2px var(--accent), 0 8px 16px rgba(0, 0, 0, 0.08);
+  display: block;
+  margin: 0 auto 1.5rem;
+}
+
+/* --- Links & Call-to-Action Buttons --- */
+.main-content a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(220, 38, 38, 0.3);
+  transition: border-color 0.2s ease;
+}
+
+.main-content a:hover {
+  color: var(--accent-hover);
+  border-bottom-color: var(--accent-hover);
+}
+
+/* Style your CV / Posts links as clean action pills if wrapped in paragraphs */
+.main-content p:last-of-type a {
+  display: inline-block;
+  background-color: var(--accent);
+  color: #ffffff;
+  border: none;
+  padding: 0.6rem 1.25rem;
+  border-radius: 8px;
+  margin-right: 0.75rem;
+  margin-top: 0.5rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  box-shadow: 0 2px 6px rgba(220, 38, 38, 0.25);
+}
+
+.main-content p:last-of-type a:hover {
+  background-color: var(--accent-hover);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+/* --- Footer --- */
+.site-footer {
+  border-top: none;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-top: 2rem;
+}
