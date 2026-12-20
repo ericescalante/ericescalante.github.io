@@ -395,12 +395,55 @@ a {
   outline-offset: 2px;
 }
 
+// Buttons and CTAs
+.cta-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+}
+
+.btn-primary {
+  background-color: var(--sriracha-red) !important;
+  color: white !important;
+
+  &:hover,
+  &:focus {
+    background-color: #b81f2e !important;
+    color: white !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(215, 38, 56, 0.3);
+  }
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--link-color);
+  border-color: var(--border-color);
+
+  &:hover,
+  &:focus {
+    background-color: var(--bg-tertiary);
+    border-color: var(--link-color);
+  }
+}
+
 // Skip link improvements
 #skip-to-content {
   position: absolute;
   top: -40px;
   left: 0;
-  background: var(--accent-primary);
+  background: var(--sriracha-red);
   color: white;
   padding: 0.5rem 1rem;
   text-decoration: none;
