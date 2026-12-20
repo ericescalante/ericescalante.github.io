@@ -8,13 +8,13 @@
   --text-secondary: #4a4a4a;
   --text-muted: #6a6a6a;
   --sriracha-red: #d72638;
-  --accent-primary: var(--sriracha-red);
-  --accent-hover: #b81f2e;
+  --teal-primary: #157878;
+  --accent-hover: #0f5a5a;
   --border-color: #e0e0e0;
   --code-bg: #f6f8fa;
   --code-text: #24292e;
-  --link-color: var(--sriracha-red);
-  --link-hover: #b81f2e;
+  --link-color: var(--teal-primary);
+  --link-hover: #0f5a5a;
 }
 
 // Dark mode
@@ -26,13 +26,13 @@
   --text-secondary: #8b949e;
   --text-muted: #6e7681;
   --sriracha-red: #ff4d5a;
-  --accent-primary: var(--sriracha-red);
-  --accent-hover: #ff6b78;
+  --teal-primary: #58a6ff;
+  --accent-hover: #79b8ff;
   --border-color: #30363d;
   --code-bg: #161b22;
   --code-text: #c9d1d9;
-  --link-color: var(--sriracha-red);
-  --link-hover: #ff6b78;
+  --link-color: var(--teal-primary);
+  --link-hover: #79b8ff;
 }
 
 // Auto dark mode based on system preference (when no manual selection)
@@ -45,12 +45,12 @@
     --text-secondary: #8b949e;
     --text-muted: #6e7681;
     --sriracha-red: #ff4d5a;
-    --accent-primary: var(--sriracha-red);
-    --accent-hover: #ff6b78;
+    --teal-primary: #58a6ff;
+    --accent-hover: #79b8ff;
     --border-color: #30363d;
     --code-bg: #161b22;
     --code-text: #c9d1d9;
-    --link-color: var(--sriracha-red);
-    --link-hover: #ff6b78;
+    --link-color: var(--teal-primary);
+    --link-hover: #79b8ff;
   }
 }

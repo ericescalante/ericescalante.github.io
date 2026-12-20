@@ -4,6 +4,8 @@
 // Sriracha brand color (the authentic sauce red!)
 :root {
   --sriracha-red: #d72638;
+  --teal-primary: #157878;
+  --teal-hover: #0f5a5a;
 }
 
 // Base styles
@@ -70,7 +72,7 @@ a {
 
 // Header improvements
 .page-header {
-  background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-hover) 100%);
+  background: linear-gradient(135deg, var(--teal-primary) 0%, var(--teal-hover) 100%);
   color: white;
   padding: 3rem 1.5rem;
   text-align: center;
@@ -79,6 +81,11 @@ a {
     font-size: 2.5rem;
     margin-bottom: 0.5rem;
     font-weight: 700;
+    
+    // Make "Sriracha" text red while keeping the rest teal
+    .sriracha-text {
+      color: var(--sriracha-red);
+    }
   }
 
   .project-tagline {
