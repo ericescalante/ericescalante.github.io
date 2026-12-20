@@ -82,9 +82,13 @@ a {
     margin-bottom: 0.5rem;
     font-weight: 700;
     
-    // Make "Sriracha" text red while keeping the rest teal
+    // Make "Sriracha" text red with a nicer font and better readability
     .sriracha-text {
       color: var(--sriracha-red);
+      font-family: 'Georgia', 'Times New Roman', serif;
+      font-weight: 700;
+      font-style: italic;
+      letter-spacing: 0.5px;
     }
   }
 
