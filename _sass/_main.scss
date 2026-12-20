@@ -1,6 +1,11 @@
 // Main styles using design tokens
 @use 'variables' as *;
 
+// Sriracha brand color (the authentic sauce red!)
+:root {
+  --sriracha-red: #d72638;
+}
+
 // Base styles
 * {
   box-sizing: border-box;

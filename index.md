@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Sriracha driven development
+title: <span style="color: var(--sriracha-red);">Sriracha</span> driven development
 description: Full-stack and platform engineering notes — Ruby, Go, Python, BigQuery.
 ---
 
